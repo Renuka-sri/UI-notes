@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    // typecasting - implict and explict
+    <script>
+     // implict typecasting.
+        // console.log(10-"4"); // 6
+        // console.log("10"+2); // 102
+        // console.log(10 *"4"); // 40
+        // console.log(20/"4"); // 5
+        // console.log(true+true); 2
+        // console.log(true+10); //11
+        // console.log(false+20); //20
+        // console.log(10+"false"); //10false
+        // console.log(null+10); // 10
+        // console.log(null+undefined); //nan
+        // console.log(null==undefined); // true
+    //  explicit typeconertion
+        // to conert numberstring to number we can use:- Number() , ParseInt() , parsefloat()
+            //Number()
+                // let a="10";
+                // let b="20";
+                // console.log(a+b)
+                // console.log(Number(a)+Number(b));
+                // console.log(Number(10.34)+Number(20.45));
+                // console.log(Number("10px")+Number("20px"));
+                // console.log(Number(true)+Number(false));
+            // parseInt()
+                console.log(parseInt("10")+parseInt("40"));
+                console.log(parseInt("10.68")+parseInt("40.56"));
+                console.log(parseInt("10px")+parseInt("40px"));
+                console.log(parseInt("10px")+parseInt("40"));
+                console.log(parseInt("10")+parseInt("50hello"));
+                console.log(parseInt("hello10")+parseInt("40"));
+                console.log(parseInt("10hello")+parseInt("40"));
+                console.log(parseInt("10")+parseInt("40hello20"));
+                console.log(parseInt(true)+parseInt(false));
+            // parseFloat
+                console.log(parseFloat("10.30")+parseFloat("40"));
+                console.log(parseFloat(false)+parseFloat(true));
+                console.log(parseFloat("10.30")+parseFloat("40hello"));
+                
+
+    </script>
+    
+</body>
+</html>

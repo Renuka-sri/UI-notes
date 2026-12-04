@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <script>
+        // defining strings in javascript
+        // let st1="string"    // string literals
+        // let st2='string'    // string literals
+        // let st3=`string`    // template literals
+
+        // diff b/w string literals and template literals
+
+            //to enter the string in multiple lines then we use "template literals"
+            // let s1=`hello
+            //         good morning
+            //         guys`;
+            // console.log(s1);
+            
+            // let name="sai"
+            // let balance=50000;
+            // console.log("hello"+" "+name+" "+"your bank balance is:"+" "+balance);
+            // console.log(`hello ${name} your bank balance is: ${balance} `)   // ${} --> bind the variable (intercolation) it works with only ``(back tricks) not with "" or ''.
+            // let a=10;
+            // let b=20;
+            // console.log(`${a} + ${b} is ${a+b}`)
+
+        // string manipulation methods.
+
+            // at()
+                // let st='good morning guys';
+                // console.log(st[0]);
+                // console.log(st[-1]);    
+                // console.log(st.at(-1));   // to work with negative index.
+
+            // length
+                //console.log(st.length);
+            //toUpperCase()
+                //console.log(st.toUpperCase());
+            //toLowerCase()
+                //console.log(st.toLowerCase());
+            //CharAt()
+                //console.log(st.charAt(0));
+                // let name="Renu";
+                // (name.charAt(0) >='A' && name.charAt(0) < 'Z') ? console.log("valid"):console.log("not valid");
+            //CharCodeAt(indx)
+                //let myname ="renu";
+                //console.log(myname.charCodeAt(0));
+                
+            //indexOf(char) - if char is there it returns index number if not rturns -1.
+                //let email="renu@gmail.com";
+                //console.log(email.indexOf("@"));
+
+            //includes() -> bool
+                //let course = "java script";
+                //console.log(course.includes("java"));
+                //console.log(course.includes("python"));
+            //split() -> 
+                //let s="html,css,js,python";
+                //let s1=s.split(",");
+                //console.log(s1);
+
+                //let s2="html css js python";
+                //s1=s.split("");
+                //console.log(s1);
+            //join() -> 
+                //s3=s1.join("");
+                //console.log(s3);
+            // slice() -> support -ve indx  , substr(ind num,len of char to get char)   , substring() -> doesn't support -ve indx
+                // let tech ="java script";
+                // console.log(tech.slice(0,4));
+                // console.log(tech.slice(4,0));
+                // console.log(tech.slice(-6,-4));
+                // console.log(tech.substring(-6,-4));
+                // console.log(tech.substring(4,6));
+                // console.log(tech.substr(4,5));
+                // console.log(tech.substr(4,5));
+                // console.log(tech.substr(0,4));
+            // startWith()
+                // let s="java";
+                // console.log(s.startsWith("j"));  
+            //  endsWith() 
+                // let s= "java";
+                // console.log(s.endsWith("a"));         
+
+    </script>
+    
+</body>
+</html>
