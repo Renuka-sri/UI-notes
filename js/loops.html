@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <script>
+        // for loop 
+            let color=["red","blue","green","orange"];
+            for(let i=0;i<color.length;i++){
+                console.log(color[i]);
+            }
+        // for in () --> iterations
+            for(let index in color){
+                console.log(index,color[index]);
+            }
+
+        // for of ()  --> iterations
+            for(let ele of color){
+                console.log(ele);
+            }
+        // map() --> iterations  it collect the ele and index number. first parameter is element and second is index.
+             let numbers=[1,2,3,4,5,6,6,7,8,8,9];
+            // console.log(numbers);
+            // numbers.map(function(num,index){
+            //     console.log(num,index);
+
+
+            // })
+            // let square=numbers.map(function(num,index){
+            //     return num*num;
+
+            // })
+            // console.log(square);
+            
+        
+
+        // for each() --> iterations
+            numbers.forEach(function(num,index){
+                console.log(num);
+
+            })
+
+
+
+        // filter() --> iterations used to read and write based on the condition
+            let mynumbers=[8,1,2,3,4,5,6,8,7,22]
+            let even=mynumbers.filter(function(num){
+                return num % 2 ==0; //--> if it false then it will not return.
+
+
+            });
+            console.log(even);
+        // find() --> always return first element based on the condition.
+            let firstevenele=mynumbers.find(function(num){
+                return num%2==0;
+
+            })
+            console.log(firstevenele);
+        // findIndex() ---> it returns the first element index based onthe condition.
+            let firsteveneleind=mynumbers.findIndex(function(num){
+                return num%2==0;
+
+            })
+            console.log(firsteveneleind);
+        // findlast()---> it will serch right to left
+            let firsteveneleindlst=mynumbers.findLast(function(num){
+                return num%2==0;
+
+            })
+            console.log(firsteveneleindlst);
+        // findLastIndex()
+            // findlast()---> it will serch right to left
+            let firsteveneleindlstf=mynumbers.findLastIndex(function(num){
+                return num%2==0;
+
+            })
+            console.log(firsteveneleindlstf);
+        // some() --> at least one ele satisfied with the condition then it return -->true , every() --> like logical and
+           let b= mynumbers.some(function(n){
+                return n%2==0;
+
+            })
+            console.log(b);
+
+             let c= mynumbers.every(function(n){
+                return n%2==0;
+
+            })
+            console.log(c);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>
