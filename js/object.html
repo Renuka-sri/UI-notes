@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+    <script>
+    // OBJECT--->it is collection of key and value pairs used to store releated informaton.
+        // create the object.
+        let student={
+            name:"renu",
+            sid:101,
+            course:"python",
+            fee:30000,
+            city:"HYD"
+        };
+        console.log(student);
+        // access the object properties - 2 notations are there -> dot(.) (it is static notation)and brackets ([])(it is dynamic notation.).
+        console.log(student.sid);
+        console.log(student.name);
+        console.log(student["name"]);
+        console.log(student["fee","sid"]);
+        // add new property
+        student.phn=9876543213;
+        // update 
+        student.name="renukasri";
+        // delete 
+        delete student.city;
+        console.log(student)
+        // verify the properties is it existing or not? -->in
+        console.log("name" in student);
+        console.log("city" in student);
+        // 
+    // how to create the nested object.
+        let emp={
+            empno:101,name:"renukasri",salary:800000,
+            address:{
+                city:["HYD","hytech city"],
+                state:"ts"
+            },
+            account:{
+                saving:{
+                    accno:12345,
+                    balance:123456
+
+                },
+                current:{
+                    accno:1233,
+                    balance:1234
+                }
+
+            }
+
+        };
+        console.log(emp.empno);
+        console.log(emp.address.city);
+        console.log(emp.account.current.balance);
+        console.log(emp.account.current.accno);
+        console.log(emp.account.saving.balance);
+    // destructuring the object to access the inner objects directly.
+        let{empno,name,salary,address,account}=emp;
+        console.log(empno,name,salary,address,account);
+        let{city,state}=emp.address;
+        console.log(city,state);
+        let{saving,current} =emp.account;
+        console.log(saving,current)
+        let{accno,balance}=emp.account.saving;
+        console.log(accno,balance);
+        // here let keyword doesn't allow dupliction of vriables ---> let{accno,balance}=emp.account.current;
+        // so here we use alias names-->
+        let{accno:acno,balance:bal}=emp.account.current
+        console.log(accno,bal);
+
+    // objects are allowed methods.
+        let stu={
+            id:101,
+            name:"raju",
+            eng:100,
+            te:90,
+            sc:96,
+            mat:100,
+            // method total it uses function.
+            total:function(){
+                return this.eng+this.te+this.mat+this.sc;
+            },
+            result(){
+                return (this.eng>35 && this.mat)?"pass":"fail";
+
+            }
+        };
+        console.log(stu);
+        console.log(stu.total);
+        console.log(stu.result);
+        console.log(stu.total());   // here total is method not a property so we do total().
+        console.log(stu.result());
+
+    </script>
+    
+</body>
+</html>

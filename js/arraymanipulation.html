@@ -7,6 +7,7 @@
     <script>
     // adding ele in array. 3 methods
         let color=["red","green","blue"];
+        let colors=["red","green","blue","black","pink"];
         console.log(color)
         // push() --> add the ele end of the array   push() --> re
         let l1=color.push("black")
@@ -15,8 +16,145 @@
         let l2=color.push("pink","yellow")
         console.log(l2)
         console.log(color)
+        // //unshift()--->add beginning of the array
+        // colors.unshift("white","black","green");
+        //  console.log(colors);
+         let res1 = colors.unshift("white","black","green");
+        console.log(colors);
+        console.log(res1)
+        //splice()---> it adds elements,it removes the element and it updates the element
+        let res2 = colors.splice(2,2,"hello","haii");
+        console.log(colors);
+        console.log(res2);
         
     </script>
+    <script>
+        //pop() ---->it removes last element
+         res3 = colors.pop();
+        console.log(colors);
+        console.log(res3);
+        //shift()----->removes the first element
+        res4 =colors.shift();
+        console.log(colors);
+         console.log(res4);
+         //splice()-->
+         res5= colors.splice(1,2);
+         console.log(colors);
+         console.log(res5);
+
+
+
+    </script>
+    <script>
+        //splice() vs ( slice()-->used to extract the elements
+        let a = [1,2,3,4,5,6,7,8,9,10]
+        console.log(a)
+         let b = a.slice(1,5);
+        console.log(b); // there is no change so slice methods only creates the new copy doesnt modify array
+        a.push(11);
+        console.log(a) //it creates independent copy --->shallow copy
+        // toSpliced()  ---> when we use splice it modifies the orginal array , so we can use toSpliced it does't modify orginal array it returns new array.
+            let delele=a.toSpliced(1,3);
+            console.log(delele);
+            console.log(a)
+    </script>
+    <script>
+    // .sort()
+        let s = [1,100,34,34,57,23,0,1,2,3,55];
+            // s.sort();    // it sort based on the string sorting  means based on alphabet 
+            // console.log(s);
+       // based on the numbers  asscending order.
+                    // let asc= s.sort(function(a,b){
+                    //         return a-b;
+
+                    //     });
+                    //     console.log(asc);
+                    //     console.log(s);
+
+        // based on the numbers  descending order.
+                // let dsc= s.sort(function(a,b){
+                //     return b-a;
+
+                // });
+                // console.log(dsc);
+                // console.log(s);
+                
+        // toSorted() --> doesn't modify the orginal array
+                // let toasc= s.toSorted(function(a,b){
+                //     return b-a;
+
+                // });
+                // console.log(toasc);
+                // console.log(s);
+
+        // conact()
+            let even=[2,4,6,8,10];
+            let odd=[1,3,5,7,9];
+            let hun=[10,20,30,40];
+            let all=even.concat(odd,hun);
+            console.log(all);
+        // spred operator(...) -> used to create copy the ele  ->expend elements (used for unpacked ele)
+            let neweven = [...even];
+            console.log(neweven); 
+            
+            let allele1 = [...even,odd];
+            console.log(allele1);  
+            
+            let allele = [...even,...odd];
+            console.log(allele);
+        // math.max(val1,val2,....)
+        console.log(Math.max(10,20,30));
+        console.log(Math.max(hun));
+        console.log(Math.max(...hun));  
+    </script>
+
+    <script>
+        // array dest -->  assigning array element into different variables.
+
+            let colours=["red","blue","green","gold","black","white","yellow","pink"];
+            // let[x,y,z,u] = colours;
+            let[x,y,,z] = colours;
+
+            console.log(x,y,z);
+        // rest operator(...) --> collect elements,--> used to group values.
+        // to collect the some ele in form of variables and some in the form of array -> for that we can use rest operator(...).
+            let[b1,b2,,,...arr1] = colours;
+            console.log(b1,b2,arr1);
+        
+
+        // number reference.
+                let aa=10;
+                let bb=aa;
+                console.log(aa);
+                console.log(bb);
+                aa=5+aa;
+                console.log(aa);
+                console.log(bb);
+        // array reference copy
+                let n1=[10,20,30];
+                let n2=n1;
+                console.log(n1);
+                console.log(n2);
+                n1.push(5);
+                console.log(n1);
+                console.log(n2);
+                n2.push(40);
+                console.log(n1);
+                console.log(n2);
+        // shallow copy
+            let col=["red","blue","green","gold","black","white","yellow"];
+            let newcol=[...col];
+            console.log(newcol);
+            console.log(col);
+            newcol.push("pink");
+            col.push("brown");
+            console.log(newcol);
+            console.log(col);
+        // 
+
+
+    </script>
+
     
 </body>
 </html>
