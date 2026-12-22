@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <script>
+// function in js is a block of reusable code desigened to perform particular tasks.
+        // how many ways we can create a function
+    // --> first way
+        printmessage(); //possible.
+         function printmessage() {   // function declaration
+            // function body
+            console.log("Hello students");
+            return "hello guys";
+         };
+
+        printmessage(); //  calling function
+        msg1=printmessage();
+        console.log(msg1);
+
+    //---> second way function expression (name less function)
+        //msg() // not possible
+        let msg=function(){
+            console.log("Hello students")
+        };
+        //console.log(msg) // it prints the entire function
+        msg(); // function call
+
+        // differences b/w them ->  by using normal function we can access the function before declaration where function expression are not hoisted.
+
+    // arrow function --> there is no function keyword and function name.
+
+        let msg3=()=> console.log("from msg3") ;
+        msg3();
+        
+        let msg2=(a,b)=>{
+             console.log(a+b);
+             };
+        msg2(1,2);
+// function models -> we have total 4 models 
+             /*
+             1)no args , no return type
+             2)no args, with return type
+             3)with args , no return type
+             4)with args , with return type
+             */
+
+    </script>
+    
+</body>
+</html>

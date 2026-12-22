@@ -5,6 +5,7 @@
 </head>
 <body>
     <script>
+    /*
     // OBJECT--->it is collection of key and value pairs used to store releated informaton.
         // create the object.
         let student={
@@ -93,6 +94,79 @@
         console.log(stu.result);
         console.log(stu.total());   // here total is method not a property so we do total().
         console.log(stu.result());
+    //  optional chaining operator(?):- it allows us to safelly access object properties , nested properties , methods without getting type error.  
+        let product={
+            id:101,
+            name:"samsung",
+            price:8000,
+            rating:{
+                rate:5.0
+            },
+            address:null,
+            print(){
+                null;
+
+            }
+        };
+        console.log(product.id);
+        console.log(product.name);
+        console.log(product.price);
+        //console.log(product.rating.rate);
+        console.log(product.rating?.rate);  // here we used the  optional chaining operator(?).
+        console.log(product.address);
+        console.log(product.address?.city);
+        console.log(product.print());
+        console.log(product.print?.());
+    */
+
+    // how to copy the object properties
+        /*
+        let student={
+            id:101,
+            name:"sai",
+            course:"python",
+            fee:9000
+        }
+
+        let updatestudent={
+            ...student,
+            city:"hyd",
+            state:"ts",
+            fee:8000
+            
+        }
+        console.log(updatestudent); */
+    // reference copy (= operator)
+        /*
+        let student={
+            id:101,
+            name:"sai",
+            course:"python",
+            fee:9000
+        }
+        console.log(student);
+        let mystudent=student;
+        console.log(mystudent);
+        student.city="hyd";
+        console.log(mystudent);*/
+    //  spread operator creates -> shallow copy (it works up to outer level.)
+        let student={ 
+            id:101,
+            name:"sai",
+            course:"python",
+            fee:9000,
+            address:{
+                city:"hyd"
+            }
+        }
+        console.log(student);
+        let mystudent={...student};
+        console.log(mystudent);
+        student.city="hyd";
+        console.log(mystudent);
+        console.log(student);
+        student.address.city="vizag";
+        console.log(student);
 
     </script>
     

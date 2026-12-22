@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+
+
+<script>
+// array
+
+
+
+let students=[
+{sid:101,name:"sai",course:"java",fees:8000},
+{sid:102,name:"pooja",course:"python",fees:3000},
+{sid:103,name:"kaveri",course:"ui",fees:7000},
+{sid:104,name:"ravi",course:"java",fees:6000},
+{sid:105,name:"hello",course:"python",fees:2000},
+{sid:106,name:"sahasra",course:"java",fees:7000}
+];
+
+console.log(students);
+
+
+// maxfees  student
+
+
+
+let numbers1=[100,600,900,750];
+
+
+let maxvalue=numbers1.reduce((max,num)=>{
+
+    return (num<max)?num:max
+
+});
+
+console.log(maxvalue);
+
+let result1=students.reduce((groupCount,s)=>{
+
+if(groupCount[s.course])
+{
+
+    groupCount[s.course]=groupCount[s.course]+1
+}
+
+else{
+    groupCount[s.course]=1;
+}
+
+    return groupCount;
+
+},{});
+
+console.log(result1);
+
+
+
+//max fees
+
+
+let maxSalary=students.reduce((max,s)=>{
+
+  return  s.fees>max.fees?s:max
+
+},students[0]);
+
+
+console.log(maxSalary);
+// course wise fees
+
+
+let groupSum=students.reduce((group,s)=>{
+
+if(group[s.course])
+{
+
+    group[s.course]=group[s.course]+s.fees
+}
+else{
+    group[s.course]=s.fees
+}
+
+return group;
+    
+},{});
+
+console.log(groupSum);
+
+*/
+
+//count course wise students
+
+/*
+let countStudents=students.reduce((group,s)=>{
+
+if(group[s.course])
+{
+
+    group[s.course]=group[s.course]+1
+}
+else{
+    group[s.course]=1;
+}
+
+return group;
+    
+},{});
+
+console.log(countStudents);
+
+*/
+
+
+// wap print all students id,name,course...
+
+
+students.map(function(s){
+    console.log(s.sid,s.name,s.course,s.fees);
+
+});
+
+// wap print only java students
+
+
+let java=students.filter(function(s){
+    return s.course==="java";
+});
+
+console.log(java);
+
+
+// find first ui student
+
+let found=students.find(function(s){
+    return s.course=="ui"
+});
+console.log(found);
+
+// sum the total fees
+
+
+// reduce()
+
+let numbers=[10,30,40];
+let total=numbers.reduce((total,value)=>total+value,0);
+console.log(total);
+
+let totalFees=students.reduce((totalFees,s)=>totalFees+s.fees,0);
+console.log(totalFees);
+
+// delete ui students
+
+
+let afterremove=students.filter((s)=>{
+    return s.course!=="ui";
+});
+
+console.log(afterremove);
+
+
+</script>
+
+ <script>
+        // let s1={sid:101,name:"sai",course:"java",fee:550};
+        // let s2={sid:102,name:"saisrii",course:"pytho",fee:500};
+        // let s3={sid:103,name:"renu",course:"ui",fee:650};
+        // let s4={sid:104,name:"manu",course:".net",fee:650};
+        // let s5={sid:105,name:"renu sri",course:"database",fee:650};
+        // let s6={sid:106,name:"manu sri",course:"backen",fee:750};
+
+        // let students=[s1,s2,s3,s4,s5,s6];
+        // console.log(students);
+        // // sum the fee
+        // let total=students.reduce((total,s)=>total+s.fee,0);
+        // console.log(total);
+        // // remove the ui course
+        // let afterremoveui=students.filter(function(s){
+        //     return s.course!=="ui";
+
+        // });
+        // console.log(afterremoveui);
+
+    </script>
+
+    
+</body>
+</html>

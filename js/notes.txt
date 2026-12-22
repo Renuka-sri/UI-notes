@@ -1,4 +1,11 @@
 19-11-26
 JAVASCRIPT:-
+inline
+internal , external
+tokens
+datatypes
+typecasting
+operators
 
-    
+
+arrays,objects,operators.
