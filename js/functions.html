@@ -45,6 +45,78 @@
              3)with args , no return type
              4)with args , with return type
              */
+            // color=["red","green","yellow"];
+            // tech=["html","css","javascript","react"];
+            // function printelements(ele){
+            //     ele.map((lst) => console.log(lst)); 
+            // }
+            // printelements(color);
+            // printelements(tech);
+
+            function student(){
+                return {
+                    id:101,
+                    name:"renu",
+                    course:"python full stack"
+                }
+            }
+             let {id,name,course} = student();  // destructuring
+                console.log(id,name,course);
+            // function can return a function then it called as higher order functions
+            function outer(){
+                let count = 1;
+                return function inner(){
+                    count =count+1   // outer function variables are used by inner function then it is called lexical scope.
+                    console.log(count);
+                    return count;
+                }
+            }
+            // let innervar=outer();
+            // innervar();         //even outer function execution is compled , the inner function remember the values of the outer function values that is called clouser.
+            // innervar(); // a clouser allowes to remember the outer function variables even the outer function execution is completed. 
+            // innervar();
+
+            // let myinner = outer()();
+            // console.log(myinner);
+
+            // let myinner = outer()()(); // works while a function is returned.
+            // console.log(myinner);
+
+        // a function which is returned nothing then it will store undefined whilw call the function.
+                    function undef(){
+                        return ;
+                        return    
+                        10;     // it will give undefined
+                    }
+                    let undef1=undef();
+                    console.log(undef1);
+        // default arguments
+            // function sum(a,b=0){
+            //     console.log(a+b);
+
+            // }
+            // sum(10);
+            // sum(10,20);
+            // sum(10,undefined);
+            // sum(10,null);
+            // sum(10,20,20,40); // it will consider only 10,20.
+        // rest operator
+            // function sum1(...nums){
+            //     console.log(nums);
+            // }
+            // sum1(1,2,3,4,5,6,7,8,9);
+
+            function sum1(a,b,c,...nums){
+                console.log(nums);
+                console.log(a,b,c);
+            }
+
+            sum1(1,2,3,4,5,6,7,8,9);
+
+    
+            
+
+
 
     </script>
     
